@@ -1,0 +1,12 @@
+
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "miprimer.mod",
+  "name": "Mi Primer Mod",
+  "version": "v1.0.0",
+  "developer": "MiUsuario",
+  "description": "Mi primer mod creado desde Android."
+}
